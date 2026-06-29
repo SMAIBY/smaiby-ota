@@ -103,6 +103,57 @@ Before flashing a model, the updater should verify:
 
 Only verified models should be installed.
 
+## Generating the SHA256 Checksum (Windows)
+
+Before publishing a new AI model, calculate its SHA256 checksum and add it to the `manifest.json` file.
+
+### Using Windows PowerShell
+
+Open a PowerShell window in the directory containing the model file and execute:
+
+```powershell
+Get-FileHash .\smaiby_model_v1.0.1.bin -Algorithm SHA256
+```
+
+Example output:
+
+```text
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          8F3B47A5D3A9F5D9A0D6D0A2D1F54C9B1A6F7F87F5F34B0F1E6D4A3A1E7C9A1B       C:\Models\smaiby_model_v1.0.1.bin
+```
+
+Copy the value from the **Hash** column into the `manifest.json` file:
+
+```json
+{
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/<USER>/smaiby-ota/main/models/smaiby_model_v1.0.1.bin",
+    "size": 734512,
+    "sha256": "8F3B47A5D3A9F5D9A0D6D0A2D1F54C9B1A6F7F87F5F34B0F1E6D4A3A1E7C9A1B"
+}
+```
+
+### Using the Windows Command Prompt
+
+Alternatively, open a Command Prompt and run:
+
+```cmd
+certutil -hashfile smaiby_model_v1.0.1.bin SHA256
+```
+
+Example output:
+
+```text
+SHA256 hash of smaiby_model_v1.0.1.bin:
+8f3b47a5d3a9f5d9a0d6d0a2d1f54c9b1a6f7f87f5f34b0f1e6d4a3a1e7c9a1b
+
+CertUtil: -hashfile command completed successfully.
+```
+
+The checksum should always be recalculated after every model rebuild, even if the filename remains unchanged.
+
+
 ---
 
 ## Supported Hardware
