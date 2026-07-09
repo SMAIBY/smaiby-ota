@@ -1,10 +1,10 @@
 {
   "product": "smaiby",
   "target": "grove_vision_ai_v2",
-  "version": "1.0.2",
-  "url": "https://raw.githubusercontent.com/SMAIBY/smaiby-ota/refs/heads/main/2026-06-29_ei-mark1-object-detection-tensorflow-lite-int8-quantized-model.264_vela.tflite",
-  "size": 37376,
-  "sha256": "5CF9F732A32654EC386E8676AB2F1CDEDD0A12FC95F9B7D675E36836596FE909",
+  "version": "1.0.3",
+  "url": "https://raw.githubusercontent.com/SMAIBY/smaiby-ota/refs/heads/main/2026-07-09_model_vela.tflite",
+  "size": 48064,
+  "sha256": "b8cc4c84b7fb25dc8cabd7a0955c2a6a2323eb4028409d44c2d362bfc097b035",
   "min_device_fw": "1.0.0",
   "force": false
 }
