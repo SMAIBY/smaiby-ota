@@ -2,9 +2,9 @@
   "product": "smaiby",
   "target": "grove_vision_ai_v2",
   "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/SMAIBY/smaiby-ota/refs/heads/main/2026-07-09_model_vela.tflite",
-  "size": 48064,
-  "sha256": "b8cc4c84b7fb25dc8cabd7a0955c2a6a2323eb4028409d44c2d362bfc097b035",
+  "url": "https://raw.githubusercontent.com/SMAIBY/smaiby-ota/refs/heads/main/2026-12-13_model_vela.tflite",
+  "size": 37680,
+  "sha256": "05B20B2F40B5525EB552DEC1ED8116EC50C846ED012B47309B0D603B11CCCD40",
   "min_device_fw": "1.0.0",
   "force": false
 }
